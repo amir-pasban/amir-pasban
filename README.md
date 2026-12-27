@@ -173,6 +173,10 @@ A modern web application for converting currencies and measurement units with a 
 <img src="https://img.icons8.com/fluency/48/instagram-new.png"/>
 </a>
 
+<a href="https://www.linkedin.com/in/amir-pasban-developer" target="_blank">
+    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"/>
+</a>
+
 <a href="mailto:AmirPasban.dev@gmail.com">
 <img src="https://img.icons8.com/color/48/gmail-new.png"/>
 </a>
