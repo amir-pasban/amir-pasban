@@ -111,23 +111,6 @@ My personal portfolio where I showcase my projects, skills and journey as a Fron
 
 <td align="center" width="50%">
 
-### 💱 Tabdil JO
-
-A modern web application for converting currencies and measurement units with a clean and responsive interface.
-
-<br>
-
-<a href="https://github.com/amir-pasban/converter">
-<img src="https://img.shields.io/badge/Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<a href="https://amir-pasban.github.io/converter/">
-<img src="https://img.shields.io/badge/Live Demo-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
 </tr>
 </table>
 
